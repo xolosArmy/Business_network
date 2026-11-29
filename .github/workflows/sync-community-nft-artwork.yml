@@ -10,6 +10,7 @@ on:
       - "scripts/sync-tonalli-en-el-xolo-artwork.mjs"
       - "scripts/sync-encarnacion-de-xolotl-artwork.mjs"
       - "scripts/sync-la-mutacion-es-el-mensaje-artwork.mjs"
+      - "scripts/sync-los-cuatrocientos-reflejos-artwork.mjs"
       - ".github/workflows/sync-community-nft-artwork.yml"
   workflow_dispatch:
 permissions:
@@ -39,6 +40,8 @@ jobs:
         run: node scripts/sync-encarnacion-de-xolotl-artwork.mjs
       - name: Recuperar PNG verificado del NFT #006 desde IPFS
         run: node scripts/sync-la-mutacion-es-el-mensaje-artwork.mjs
+      - name: Recuperar PNG verificado del NFT #007 desde IPFS
+        run: node scripts/sync-los-cuatrocientos-reflejos-artwork.mjs
       - name: Publicar archivo exacto en GitHub Pages
         run: |
           if git status --porcelain -- assets/colectividad-xoloitzcuintle/ | grep -q .; then

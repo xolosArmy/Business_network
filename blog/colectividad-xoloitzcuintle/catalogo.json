@@ -136,6 +136,24 @@
       },
       "explorer_url": "https://explorer.xolosarmy.xyz/token/774b3cc7be2a731f929a8ffc0473733786cdb38bc432f59856cdc5990204d7ba",
       "mint_tx_url": "https://explorer.xolosarmy.xyz/tx/774b3cc7be2a731f929a8ffc0473733786cdb38bc432f59856cdc5990204d7ba"
+    },
+    {
+      "number": 7,
+      "slug": "los-cuatrocientos-reflejos-de-tezcatlipoca",
+      "name": "Los cuatrocientos reflejos de Tezcatlipoca",
+      "date": "2026-11-29",
+      "edition": "1/1",
+      "url": "https://xolosarmy.xyz/blog/colectividad-xoloitzcuintle/los-cuatrocientos-reflejos-de-tezcatlipoca",
+      "token_id": "97c37fcdc1d8642500226bd9e3f9d3644d48b8df9b336087d24581fe9a288833",
+      "protocol": "SLP NFT1 Child",
+      "image": "https://xolosarmy.xyz/assets/colectividad-xoloitzcuintle/los-cuatrocientos-reflejos-de-tezcatlipoca.png",
+      "original_image_sha256": "9c1086fd32925c45195dcca7fabab8da5421ed2f2df0863a56080922a8aecb5d",
+      "roblox_exhibition_status": "planned",
+      "announcement": {
+        "status": "pending"
+      },
+      "explorer_url": "https://explorer.xolosarmy.xyz/token/97c37fcdc1d8642500226bd9e3f9d3644d48b8df9b336087d24581fe9a288833",
+      "mint_tx_url": "https://explorer.xolosarmy.xyz/tx/97c37fcdc1d8642500226bd9e3f9d3644d48b8df9b336087d24581fe9a288833"
     }
   ]
 }
