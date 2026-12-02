@@ -69,7 +69,7 @@ test('module proof row reuses portal layout and collapses to one column on mobil
   assert.match(css, /@media \(max-width:600px\)[\s\S]*?\.module-grid,\.module-proof-grid,[\s\S]*?grid-template-columns:1fr;/);
 });
 
-test('Chief Dot is an active organizational role without a fabricated TM1 record', () => {
+test('Chief Dot retains active role and documents its observed TM1 registration', () => {
   const org = read('organizacion-agentica/index.html');
   const home = read('index.html');
   const published = JSON.parse(read('data/agent-identities.json'));
@@ -78,7 +78,7 @@ test('Chief Dot is an active organizational role without a fabricated TM1 record
   assert.match(org, /ACTIVO desde el 2 de diciembre de 2026/);
   assert.ok(org.indexOf('id="chief-dot"') > org.indexOf('id="identidades"'));
   assert.ok(org.indexOf('id="chief-dot"') < org.indexOf('id="verificacion"'));
-  assert.match(org, /No constituye una inscripción en Tonalli Memo/);
+  assert.match(org, /Inscripción conmemorativa en Tonalli Memo/);
   assert.match(home, /Chief Dot en su función ejecutiva activa/);
   assert.equal(published.identities.length, 3);
   assert.equal(published.operationalRoles.length, 1);
@@ -86,6 +86,10 @@ test('Chief Dot is an active organizational role without a fabricated TM1 record
   assert.equal(chief.slug, 'chief-dot');
   assert.equal(chief.status, 'ACTIVE');
   assert.equal(chief.statusSince, '2026-12-02');
-  assert.equal(chief.tm1RegistrationVerified, false);
-  assert.equal(Object.hasOwn(chief, 'txid'), false);
+  assert.equal(chief.tm1RegistrationVerified, true);
+  assert.equal(chief.txid, '9b4dfa42dcfd83ce817e520abba2f051941dcd134f208e7bb102c1eda8c3dd02');
+  assert.equal(chief.registrationDate, '2026-12-02');
+  assert.match(org, /9b4dfa42dcfd83ce817e520abba2f051941dcd134f208e7bb102c1eda8c3dd02/);
+  assert.match(org, /Verificado y visible en el feed/);
+  assert.match(org, /explorador o bloque no cotejada aquí/);
 });
