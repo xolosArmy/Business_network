@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-24",
+  "asOf": "2026-12-02",
   "identityKind": "organizational",
   "independentBlockVerification": false,
   "notice": "Los TXID registran memos conmemorativos; no conceden autoridad técnica, credenciales ni control de firma.",
@@ -28,6 +28,19 @@
       "date": "2026-11-24",
       "txid": "fb0978fda9539cbe89b00810af8f70e95d265f04f329dceb1b0c1c37d013645f",
       "status": "Captura de Tonalli Wallet; explorador no cotejado independientemente"
+    }
+  ],
+  "operationalRoles": [
+    {
+      "slug": "chief-dot",
+      "name": "Xolos Chief of Staff (Dot)",
+      "platform": "ChatGPT Dot",
+      "role": "Coordinación y continuidad ejecutiva",
+      "status": "ACTIVE",
+      "statusSince": "2026-12-02",
+      "evidenceKind": "Decisión administrativa expresa de Dirección",
+      "tm1RegistrationVerified": false,
+      "authority": "Seguimiento, conciliación del roadmap y custodia documental dentro de encargos autorizados; sin permisos técnicos ni financieros implícitos"
     }
   ]
 }
