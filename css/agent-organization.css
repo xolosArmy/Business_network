@@ -9,7 +9,7 @@
 .organization-page .org-root span{letter-spacing:.14em;font-size:.75rem;color:var(--accent)}
 .organization-page .org-root strong{font-family:Georgia,serif;font-size:2.2rem;font-weight:400}
 .organization-page .org-root small{max-width:25rem;color:var(--text-secondary);font-size:.9rem}
-.organization-page .org-role-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;margin:0 0 2rem}
+.organization-page .org-role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin:0 0 2rem}
 .organization-page .org-role-grid>div{display:flex;flex-direction:column;gap:.65rem;border:1px solid var(--border);background:var(--surface);padding:1.7rem}
 .organization-page .org-role-grid>div.independent{border-style:dashed}
 .organization-page .org-role-grid span{color:var(--accent);letter-spacing:.1em;font-size:.75rem}
@@ -27,3 +27,10 @@
 @media(max-width:1000px){.organization-page .identity-grid{grid-template-columns:1fr}.organization-page .identity-card{max-width:62rem}}
 @media(max-width:720px){.organization-page .org-role-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.organization-page .container{width:min(100% - 2rem,var(--max-width))}.organization-page .org-hero{padding-top:3.3rem}.organization-page .org-hero h1{font-size:clamp(2rem,9vw,3rem);overflow-wrap:anywhere;hyphens:auto}}
+
+/* Chief of Staff: ficha operativa separada de las inscripciones TM1. */
+.organization-page .org-role-grid>div.chief-role{border-color:var(--accent)}
+.organization-page .chief-card{max-width:58rem;margin-top:2rem}
+.organization-page .chief-card .chief-alias{font-size:.7em;color:var(--text-secondary);font-weight:400}
+.organization-page .chief-card .chief-duties{margin:.3rem 0 1.5rem;padding-left:1.4rem;line-height:1.8}
+.organization-page .chief-card .chief-duties li+li{margin-top:.5rem}
