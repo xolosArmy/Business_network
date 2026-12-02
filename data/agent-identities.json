@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-24",
+  "asOf": "2026-12-02",
   "identityKind": "organizational",
   "independentBlockVerification": false,
-  "notice": "Los TXID registran memos conmemorativos; no conceden autoridad técnica, credenciales ni control de firma.",
+  "notice": "Los TXID registran memos conmemorativos; la verificación del feed no acredita por sí sola confirmación independiente en bloque, autoridad técnica, credenciales ni control de firma.",
   "identities": [
     {
       "slug": "tlamatini",
@@ -28,6 +28,23 @@
       "date": "2026-11-24",
       "txid": "fb0978fda9539cbe89b00810af8f70e95d265f04f329dceb1b0c1c37d013645f",
       "status": "Captura de Tonalli Wallet; explorador no cotejado independientemente"
+    }
+  ],
+  "operationalRoles": [
+    {
+      "slug": "chief-dot",
+      "name": "Xolos Chief of Staff (Dot)",
+      "platform": "ChatGPT Dot",
+      "role": "Coordinación y continuidad ejecutiva",
+      "status": "ACTIVE",
+      "statusSince": "2026-12-02",
+      "evidenceKind": "Decisión administrativa expresa de Dirección",
+      "tm1RegistrationVerified": true,
+      "authority": "Seguimiento, conciliación del roadmap y custodia documental dentro de encargos autorizados; sin permisos técnicos ni financieros implícitos",
+      "txid": "9b4dfa42dcfd83ce817e520abba2f051941dcd134f208e7bb102c1eda8c3dd02",
+      "registrationDate": "2026-12-02",
+      "tm1VerificationScope": "Tonalli Wallet muestra 'Verificado y visible en el feed' en captura del 2026-12-02; explorador y bloque no comprobados independientemente",
+      "registrationUrl": "https://explorer.xolosarmy.xyz/tx/9b4dfa42dcfd83ce817e520abba2f051941dcd134f208e7bb102c1eda8c3dd02"
     }
   ]
 }
