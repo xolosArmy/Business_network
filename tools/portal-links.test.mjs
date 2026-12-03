@@ -93,3 +93,38 @@ test('Chief Dot retains active role and documents its observed TM1 registration'
   assert.match(org, /Verificado y visible en el feed/);
   assert.match(org, /explorador o bloque no cotejada aquí/);
 });
+
+
+test('ratified organizational chart preserves authority, responsibilities and fail-closed boundaries', () => {
+  const org = read('organizacion-agentica/index.html');
+  const data = JSON.parse(read('data/agent-identities.json'));
+  assert.match(org, /TEPOZTLI-XAN-20261202-03/);
+  assert.match(org, /Fernando el 2 de diciembre de 2026 a las 18:18 CST/);
+  assert.match(org, /AUTORIDAD RAÍZ · DIRECCIÓN[\s\S]*?<strong>Fernando<\/strong>/);
+  const leadership = org.match(/<div class="org-leadership"[\s\S]*?<\/div>/)?.[0];
+  assert.ok(leadership, 'three governance roles must be present');
+  assert.equal((leadership.match(/class="org-leader/g) || []).length, 3);
+  for (const name of ['Tlamatini','Tepoztli','Chief Dot']) {
+    assert.ok(leadership.includes(name), `${name} must report under Fernando`);
+  }
+  assert.equal(leadership.includes('Tlacuilo'), false, 'Tlacuilo belongs to Gemini P-CU, not root governance');
+  assert.match(org, /Gemini[\s\S]*?P-CU · Tlacuilo, escriba/);
+  assert.match(org, /Antigravity CLI[\s\S]*?P-OP · ejecución/);
+  assert.match(org, /Agente por API[\s\S]*?Por agregar/);
+  assert.match(org, /ViaCGatedHarness[\s\S]*?Ed25519[\s\S]*?fail-closed/);
+  assert.match(org, /sin GitHub conectado \(ruta prevista, sin fecha\)/);
+  assert.match(org, /ORG-0 NO-GO/);
+  assert.match(org, /Tonalli Wallet[\s\S]*?Única frontera de custodia y firma/);
+  assert.match(org, /Un avance verificable al día para todo el sistema/);
+  assert.match(org, /18:00, hora de Ciudad de México/);
+  assert.match(org, /Primer frente prioritario: R0\.3\.3/);
+  assert.match(org, /pendiente de cotejo/i);
+  assert.equal(data.organization.agreementId, 'TEPOZTLI-XAN-20261202-03');
+  assert.equal(data.organization.authorizationState, 'ORG-0 NO-GO');
+  assert.equal(data.organization.adkSpecialists.length, 5);
+  assert.equal(data.organization.capabilities[1].function, 'P-CU · Tlacuilo, escriba');
+  assert.equal(data.organization.dailyVerifiableOutputsGoal, 1);
+  assert.equal(data.operationalRoles[0].status, 'ACTIVE');
+  assert.equal(data.operationalRoles[0].txid, '9b4dfa42dcfd83ce817e520abba2f051941dcd134f208e7bb102c1eda8c3dd02');
+  assert.equal(data.identities.length, 3);
+});
