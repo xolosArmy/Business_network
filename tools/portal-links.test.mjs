@@ -103,7 +103,7 @@ test('ratified organizational chart preserves authority, responsibilities and fa
   assert.match(org, /AUTORIDAD RAÍZ · DIRECCIÓN[\s\S]*?<strong>Fernando<\/strong>/);
   const leadership = org.match(/<div class="org-leadership"[\s\S]*?<\/div>/)?.[0];
   assert.ok(leadership, 'three governance roles must be present');
-  assert.equal((leadership.match(/class="org-leader/g) || []).length, 3);
+  assert.equal((leadership.match(/<article class="org-leader/g) || []).length, 3);
   for (const name of ['Tlamatini','Tepoztli','Chief Dot']) {
     assert.ok(leadership.includes(name), `${name} must report under Fernando`);
   }
