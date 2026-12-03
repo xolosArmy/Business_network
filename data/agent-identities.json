@@ -46,5 +46,63 @@
       "tm1VerificationScope": "Tonalli Wallet muestra 'Verificado y visible en el feed' en captura del 2026-12-02; explorador y bloque no comprobados independientemente",
       "registrationUrl": "https://explorer.xolosarmy.xyz/tx/9b4dfa42dcfd83ce817e520abba2f051941dcd134f208e7bb102c1eda8c3dd02"
     }
-  ]
+  ],
+  "organization": {
+    "agreementId": "TEPOZTLI-XAN-20261202-03",
+    "ratifiedAt": "2026-12-02T18:18:00-06:00",
+    "ratifiedBy": "Fernando",
+    "rootAuthority": "Fernando",
+    "strategicDirection": "Tlamatini",
+    "independentDocumentaryReview": "Tepoztli",
+    "chiefOfStaff": "Chief Dot",
+    "chiefStatus": "ACTIVE",
+    "chiefResponsibilities": "Seguimiento del ADK y dependencias entre proyectos; no sustituye responsables ni autoriza ejecución",
+    "team": "EL EQUIPO — UNO SOLO · Vía C",
+    "capabilities": [
+      {
+        "name": "ChatGPT",
+        "function": "Orquestador"
+      },
+      {
+        "name": "Gemini",
+        "function": "P-CU · Tlacuilo, escriba"
+      },
+      {
+        "name": "Antigravity CLI",
+        "function": "P-OP · ejecución"
+      },
+      {
+        "name": "Agente por API",
+        "function": "Por agregar"
+      }
+    ],
+    "adkSpecialists": [
+      {
+        "name": "Centinela",
+        "model": "Hydrogen"
+      },
+      {
+        "name": "Arquitecto",
+        "model": "Carbon"
+      },
+      {
+        "name": "Engineer",
+        "model": "Neon"
+      },
+      {
+        "name": "Tlacuilo",
+        "model": "Neon"
+      },
+      {
+        "name": "Auditor",
+        "model": "Carbon"
+      }
+    ],
+    "githubAccess": "No conectado; ruta prevista sin fecha",
+    "authorizationState": "ORG-0 NO-GO",
+    "dailyVerifiableOutputsGoal": 1,
+    "dailyCloseTime": "18:00 America/Mexico_City",
+    "firstPriority": "R0.3.3 — paquete exacto, manifiesto y pruebas negativas offline; cotejo independiente pendiente",
+    "monetaryAuthority": "Tonalli Wallet — única custodia y firma"
+  }
 }

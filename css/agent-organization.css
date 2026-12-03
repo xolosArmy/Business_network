@@ -34,3 +34,47 @@
 .organization-page .chief-card .chief-alias{font-size:.7em;color:var(--text-secondary);font-weight:400}
 .organization-page .chief-card .chief-duties{margin:.3rem 0 1.5rem;padding-left:1.4rem;line-height:1.8}
 .organization-page .chief-card .chief-duties li+li{margin-top:.5rem}
+
+
+/* Organigrama ratificado el 02-dic-2026: gobernanza, equipo único y límites. */
+.organization-page .org-leadership{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;margin:0 0 2rem}
+.organization-page .org-leader{min-width:0;padding:1.4rem;border:1px solid var(--border);background:var(--surface)}
+.organization-page .org-leader.independent{border-style:dashed}
+.organization-page .org-leader.chief-role{border-color:var(--accent)}
+.organization-page .org-leader>span{color:var(--accent);font-size:.73rem;letter-spacing:.1em}
+.organization-page .org-leader h3{margin:.65rem 0;font-family:Georgia,serif;font-size:clamp(1.55rem,2.4vw,2rem);font-weight:400}
+.organization-page .org-leader p{line-height:1.6;color:var(--text-secondary);margin:0}
+.organization-page .org-team{border:1px solid var(--accent);background:#101a16;padding:clamp(1.1rem,3vw,2rem);margin:2rem 0}
+.organization-page .org-team-heading{display:flex;gap:1rem;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin-bottom:1.1rem}
+.organization-page .org-team-heading h3{margin:.3rem 0 0;font-size:clamp(1.4rem,2vw,1.95rem)}
+.organization-page .org-team-state{border:1px solid #775f49;color:#ead2b4;font-size:.8rem;padding:.4rem .65rem;white-space:nowrap}
+.organization-page .org-capabilities{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+.organization-page .org-capabilities article{min-width:0;border:1px solid var(--border);background:var(--surface);padding:1rem}
+.organization-page .org-capabilities h4{font-size:1.08rem;margin:0 0 .5rem}
+.organization-page .org-capabilities p{font-size:.88rem;color:var(--text-secondary);line-height:1.55;margin:.3rem 0 0}
+.organization-page .org-capabilities .org-custodian{border-color:var(--accent)}
+.organization-page .org-capabilities .planned{border-style:dashed}
+.organization-page .org-chain-label{margin:1.7rem 0 .8rem;font-size:1.05rem}
+.organization-page .org-specialists{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem;counter-reset:chain}
+.organization-page .org-specialists li{counter-increment:chain;min-width:0;border:1px solid var(--border);border-radius:1rem;padding:.55rem .7rem;display:flex;flex-wrap:wrap;gap:.25rem .5rem;align-items:center}
+.organization-page .org-specialists li::before{content:counter(chain,decimal-leading-zero);color:var(--accent);font-size:.7rem}
+.organization-page .org-specialists li strong{font-size:.91rem}
+.organization-page .org-specialists li span{font-size:.78rem;color:var(--text-secondary)}
+.organization-page .org-harness{margin:1.5rem 0 0;color:var(--text-secondary);font-size:.91rem;line-height:1.75}
+.organization-page .org-boundaries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.7rem 0 2.2rem}
+.organization-page .org-boundaries article{border:1px solid var(--border);padding:1.2rem;background:var(--surface)}
+.organization-page .org-boundaries article.inactive{border-style:dashed;opacity:.72}
+.organization-page .org-boundaries article.inactive h3{text-decoration:line-through}
+.organization-page .org-boundaries h3{font-size:1.12rem;margin:0 0 .5rem}
+.organization-page .org-boundaries p{font-size:.91rem;line-height:1.6;color:var(--text-secondary);margin:0}
+.organization-page .org-portfolio h3{font-size:1.3rem;margin:0 0 1rem}
+.organization-page .org-projects{list-style:none;margin:0 0 2rem;padding:0;display:flex;flex-wrap:wrap;gap:.65rem}
+.organization-page .org-projects li{border:1px solid var(--border);border-radius:1.5rem;padding:.4rem .85rem;background:var(--surface);font-size:.88rem}
+.organization-page .org-daily{border:1px solid var(--accent);padding:clamp(1.1rem,3vw,1.8rem);background:#151d18}
+.organization-page .org-daily h3{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.4rem 0 1rem}
+.organization-page .org-daily p{line-height:1.7;max-width:75rem}
+.organization-page .org-daily p:last-child{margin-bottom:0}
+.organization-page .org-source{font-size:.81rem;line-height:1.7;margin-top:1.3rem}
+@media(max-width:1100px){.organization-page .org-capabilities{grid-template-columns:repeat(2,minmax(0,1fr))}.organization-page .org-specialists{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.organization-page .org-leadership{grid-template-columns:1fr}.organization-page .org-boundaries{grid-template-columns:1fr}}
+@media(max-width:560px){.organization-page .org-capabilities{grid-template-columns:1fr}.organization-page .org-specialists{grid-template-columns:repeat(2,minmax(0,1fr))}}
