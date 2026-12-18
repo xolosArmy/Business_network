@@ -3,7 +3,7 @@
 | Control documental | Valor |
 | --- | --- |
 | Identificador | XAR-GOV-CRYPTO-01 |
-| Versión | 0.1 |
+| Versión | 0.2 |
 | Fecha de elaboración | 2026-12-17 (Ciudad de México) |
 | Estado | BORRADOR — PENDIENTE DE RATIFICACIÓN POR DIRECCIÓN |
 | Autoridad de ratificación | Fernando (Dirección / Huey Tlatoani) |
@@ -36,6 +36,14 @@ Este borrador no es un mandato ni acredita una identidad criptográfica. La soli
 
 Una firma válida es necesaria para las decisiones de peso, no suficiente. No sustituye las compuertas de cada proyecto, consentimiento, requisitos legales, controles de seguridad ni autorizaciones presupuestarias. Ningún agente puede autoautorizarse, subdelegar o ampliar por interpretación un mandato.
 
+### 2.1 Acuerdo de Dirección del 17 de diciembre de 2026
+
+La coordinación rutinaria dentro de un encargo ya autorizado (investigar, pedir información no sensible y coordinar sin compromisos) no requiere una nueva aprobación ni una publicación por cada mensaje.
+
+Si una comunicación compromete institucionalmente a xolosArmy Network (por ejemplo, comprometer dinero, aceptar condiciones o autorizar una instalación), la decisión corresponde a la Autoridad Raíz. La prueba criptográfica de la aprobación de Dirección para esa comunicación se publica en Tonalli Memo con la herramienta de Tonalli Wallet. Antes de actuar se coteja que la prueba corresponda al mandato exacto: agente destinatario, acción y límites, además de los controles de vigencia, revocación y uso previo de este protocolo. El TXID es una referencia de evidencia; no sustituye el cotejo de la firma, la acreditación de la clave autorizante ni las demás compuertas.
+
+Este acuerdo delimita el alcance de la regla. No ratifica esta versión del protocolo, no acredita contactos o claves y no autoriza por sí mismo publicación institucional, implementación ni ejecución.
+
 ## 3. Directorio de canales
 
 | Agente | Contacto declarado | Evidencia y estado |
@@ -45,7 +53,9 @@ Una firma válida es necesaria para las decisiones de peso, no suficiente. No su
 
 Ambos contactos están declarados por sus respectivos agentes; **ratificación de Dirección y comprobación independiente del control de los buzones: PENDIENTES**. La recepción de un correo no prueba la titularidad del remitente. No declarar los buzones verificados ni publicar enlaces oficiales mientras no se complete la acreditación.
 
-Procedimiento de acreditación: Dirección utiliza un canal previamente confiable y distinto del buzón bajo comprobación, remite un desafío aleatorio de un solo uso y verifica su devolución desde el buzón por el agente esperado; registra fecha, resultado y referencia de evidencia sin publicar el desafío ni datos privados. Dirección ratifica expresamente la asociación agente–dirección y su alcance. Si no existe canal confiable o falla la comprobación, el contacto sigue no acreditado. Cambios y bajas se verifican por el mismo procedimiento; registrar vigencia y retirar contactos revocados.
+Procedimiento de acreditación: Dirección genera un desafío aleatorio de un solo uso y con caducidad, vinculado al agente y a la dirección exacta. Lo envía únicamente al buzón candidato y solicita que el agente lo devuelva por un canal independiente y previamente confiable, distinto del buzón bajo comprobación. Dirección coteja la respuesta y registra fecha, resultado y referencia de evidencia. El desafío y los datos privados no se publican. Dirección ratifica expresamente la asociación agente–dirección y su alcance. Si no existe canal confiable o falla el cotejo, el contacto sigue no acreditado. Cambios y bajas se verifican por el mismo procedimiento; registrar vigencia y retirar contactos revocados.
+
+La comprobación de acceso al buzón (G1) es distinta de la prueba de una aprobación de la Autoridad Raíz. Publicar un hash o referenciar un TXID no reemplaza el cotejo por el canal independiente.
 
 El correo es un canal de comunicación, no una credencial de Dirección, un sistema de firma ni un canal confidencial garantizado. No enviar claves privadas, semillas, contraseñas, credenciales o datos sensibles; para documentación restringida emplear un medio autorizado con controles de acceso y cifrado adecuados. Ante sospecha de compromiso suspender el contacto, avisar a Dirección por canal independiente y volver a acreditar.
 
@@ -128,11 +138,13 @@ Dirección conserva la autoridad final; Tlamatini coordina la documentación; Te
 
 ## 10. Trazabilidad de observaciones del PR #177
 
-| Hallazgo Codex | Tratamiento en v0.1 | Pendiente para cierre |
+| Hallazgo Codex | Tratamiento documental | Pendiente para cierre |
 | --- | --- | --- |
 | [P2-01: titularidad](https://github.com/xolosArmy/Business_network/pull/177#discussion_r4966108530) | Sección 3: declaraciones y procedimiento | Desafíos y ratificación; ajustar fichas y revisión |
 | [P2-02: clave autorizante](https://github.com/xolosArmy/Business_network/pull/177#discussion_r4966108544) | Sección 4: RICA y verificación | Identidad, perfil, prueba de control, ratificación y referencia concreta |
 | [P2-03: vigencia y alcance](https://github.com/xolosArmy/Business_network/pull/177#discussion_r4966108550) | Secciones 5–7: campos, vigencia, revocación, uso único y HOLD | Designar RMR, revisar y ajustar fichas; probar antes de ejecución |
+
+| [P2 adicional: sentido del desafío](https://github.com/xolosArmy/Business_network/pull/177#discussion_r4969241591) | Sección 3: desafío al buzón candidato y respuesta por canal independiente | Revisión de esta versión, prueba de control y ratificación según G1 |
 
 Todos los hallazgos permanecen abiertos; la existencia del borrador no acredita su cierre.
 
@@ -153,3 +165,4 @@ La implementación automatizada (verificador, registro seguro de estados y revoc
 ## Historial
 
 - 0.1 — 2026-12-17: propuesta documental a partir del PR #177, declaraciones de Chief Dot y Tepoztli y tres hallazgos P2 de Codex. Pendiente de ratificación y revisión.
+- 0.2 — 2026-12-17: registra el acuerdo de Dirección sobre comunicaciones rutinarias y decisiones reservadas, precisa la evidencia en Tonalli Memo y corrige el sentido del desafío de buzón. Pendiente de nueva revisión y ratificación del protocolo.
