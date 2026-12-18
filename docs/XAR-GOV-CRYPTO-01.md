@@ -3,7 +3,7 @@
 | Control documental | Valor |
 | --- | --- |
 | Identificador | XAR-GOV-CRYPTO-01 |
-| Versión | 0.2 |
+| Versión | 0.3 |
 | Fecha de elaboración | 2026-12-17 (Ciudad de México) |
 | Estado | BORRADOR — PENDIENTE DE RATIFICACIÓN POR DIRECCIÓN |
 | Autoridad de ratificación | Fernando (Dirección / Huey Tlatoani) |
@@ -36,13 +36,17 @@ Este borrador no es un mandato ni acredita una identidad criptográfica. La soli
 
 Una firma válida es necesaria para las decisiones de peso, no suficiente. No sustituye las compuertas de cada proyecto, consentimiento, requisitos legales, controles de seguridad ni autorizaciones presupuestarias. Ningún agente puede autoautorizarse, subdelegar o ampliar por interpretación un mandato.
 
-### 2.1 Acuerdo de Dirección del 17 de diciembre de 2026
+### 2.1 Decisión institucional de Dirección · 18 de diciembre de 2026
 
-La coordinación rutinaria dentro de un encargo ya autorizado (investigar, pedir información no sensible y coordinar sin compromisos) no requiere una nueva aprobación ni una publicación por cada mensaje.
+Principio rector: autonomía operativa, responsabilidad verificable y soberanía de la Autoridad Raíz.
 
-Si una comunicación compromete institucionalmente a xolosArmy Network (por ejemplo, comprometer dinero, aceptar condiciones o autorizar una instalación), la decisión corresponde a la Autoridad Raíz. La prueba criptográfica de la aprobación de Dirección para esa comunicación se publica en Tonalli Memo con la herramienta de Tonalli Wallet. Antes de actuar se coteja que la prueba corresponda al mandato exacto: agente destinatario, acción y límites, además de los controles de vigencia, revocación y uso previo de este protocolo. El TXID es una referencia de evidencia; no sustituye el cotejo de la firma, la acreditación de la clave autorizante ni las demás compuertas.
+1. **Explorar y proponer.** Los agentes pueden investigar, contrastar información y formular propuestas sin aprobación previa de cada paso, dentro de sus atribuciones y accesos vigentes.
+2. **Actuar dentro del encargo.** Los agentes pueden realizar actuaciones externas reversibles y no vinculantes que estén cubiertas por un mandato ya autorizado, sin una nueva aprobación criptográfica por cada actuación. Dejan registro de fecha, alcance, destinatario cuando corresponda y resultado. La reversibilidad no amplía el mandato ni exime de permisos, confidencialidad o controles del proyecto.
+3. **Comprometer a la organización.** La autorización criptográfica se reserva para decisiones que comprometan la responsabilidad institucional, por ejemplo, aceptar obligaciones, comprometer recursos o dar luz verde a una instalación. La Autoridad Raíz emite la aprobación específica y su prueba criptográfica se publica en Tonalli Memo con la herramienta de Tonalli Wallet. Antes de actuar se cotejan la prueba con el mandato exacto, la clave autorizante, el destinatario, el alcance, la vigencia, la revocación y el uso previo. El TXID referencia evidencia; no concede permisos por sí mismo.
 
-Este acuerdo delimita el alcance de la regla. No ratifica esta versión del protocolo, no acredita contactos o claves y no autoriza por sí mismo publicación institucional, implementación ni ejecución.
+**Canal directo soberano.** Las instrucciones directas de Fernando, cotejadas por un canal previamente autenticado, expresan la autoridad de Dirección en su alcance. La identidad del remitente no se presume por un nombre visible, un reenvío o una dirección de correo. El canal directo no sustituye la obligación de documentar criptográficamente y publicar la prueba de las autorizaciones que comprometan a la organización frente a terceros. Ante duda de identidad, alcance o vigencia, se detiene la actuación y se consulta a Dirección por un canal confiable.
+
+Esta decisión institucional fija el criterio que debe recoger el protocolo. No equivale a la ratificación G5 de la versión, a la acreditación efectiva de un agente o buzón, a la habilitación de ejecución ni a una autorización de integración o publicación.
 
 ## 3. Directorio de canales
 
@@ -55,13 +59,15 @@ Ambos contactos están declarados por sus respectivos agentes; **ratificación d
 
 Procedimiento de acreditación: Dirección genera un desafío aleatorio de un solo uso y con caducidad, vinculado al agente y a la dirección exacta. Lo envía únicamente al buzón candidato y solicita que el agente lo devuelva por un canal independiente y previamente confiable, distinto del buzón bajo comprobación. Dirección coteja la respuesta y registra fecha, resultado y referencia de evidencia. El desafío y los datos privados no se publican. Dirección ratifica expresamente la asociación agente–dirección y su alcance. Si no existe canal confiable o falla el cotejo, el contacto sigue no acreditado. Cambios y bajas se verifican por el mismo procedimiento; registrar vigencia y retirar contactos revocados.
 
-La comprobación de acceso al buzón (G1) es distinta de la prueba de una aprobación de la Autoridad Raíz. Publicar un hash o referenciar un TXID no reemplaza el cotejo por el canal independiente.
+La comprobación de acceso al buzón (G1) es distinta de la prueba de una aprobación de la Autoridad Raíz. Una vez cotejado el desafío y ratificada la asociación agente–buzón, Dirección registra la evidencia pública en Tonalli Memo mediante la huella SHA-256 del acta de acreditación, con una referencia no sensible; el TXID se asocia al expediente interno. No se publica el desafío, su respuesta ni datos privados. La huella permite cotejar la integridad del acta si se presenta; el TXID por sí solo no acredita quién recibió el desafío. Sin comprobación, ratificación y evidencia registrada, el contacto permanece pendiente.
 
 El correo es un canal de comunicación, no una credencial de Dirección, un sistema de firma ni un canal confidencial garantizado. No enviar claves privadas, semillas, contraseñas, credenciales o datos sensibles; para documentación restringida emplear un medio autorizado con controles de acceso y cifrado adecuados. Ante sospecha de compromiso suspender el contacto, avisar a Dirección por canal independiente y volver a acreditar.
 
 ## 4. Registro de Identidad Criptográfica Autorizante (RICA)
 
 La referencia institucional indicada por Dirección es [ecash.mx](https://ecash.mx/). Una dirección de donaciones, una aplicación wallet, un enlace web, una transacción o una inscripción TM1 **no acreditan por sí solos** una clave autorizante. La wallet oficial solo será raíz de confianza para este protocolo cuando exista un registro concreto ratificado y verificable.
+
+La identidad autorizante debe usar una clave dedicada, con un identificador y un registro propios, separada de las claves y wallets de tesorería, custodia, donaciones o pagos. No se reutiliza la clave autorizante para custodiar o mover fondos. La separación no acredita una clave candidata: la designación, la prueba de control y la ratificación G2 siguen pendientes hasta contar con evidencia.
 
 | Campo del registro RICA-001 | Estado inicial |
 | --- | --- |
@@ -150,8 +156,8 @@ Todos los hallazgos permanecen abiertos; la existencia del borrador no acredita 
 
 ## 11. Compuertas de ratificación y entrada en vigor
 
-- G1: acreditar y ratificar ambos contactos o identificarlos como no verificados sin enlaces oficiales.
-- G2: completar RICA, prueba de control, perfil de firma, validación y ratificación humana.
+- G1: acreditar y ratificar individualmente cada contacto, registrar la huella pública del acta en Tonalli Memo y cotejar su referencia; sin ello, mostrar el contacto como pendiente, sin enlaces oficiales.
+- G2: completar RICA para una clave dedicada y separada de tesorería, con prueba de control, perfil de firma, validación y ratificación de Dirección.
 - G3: designar y probar RMR, custodio y procedimiento manual de reserva, revocación y reconciliación.
 - G4: revisión independiente de Tepoztli y revisión de Codex sobre el PR actualizado; resolver observaciones y registrar evidencia.
 - G5: ratificación expresa de Dirección de versión y hash exactos, alcance, fecha efectiva y compuertas superadas; actualizar ambas fichas con referencia a la versión ratificada; autorización separada de integración y publicación.
@@ -166,3 +172,4 @@ La implementación automatizada (verificador, registro seguro de estados y revoc
 
 - 0.1 — 2026-12-17: propuesta documental a partir del PR #177, declaraciones de Chief Dot y Tepoztli y tres hallazgos P2 de Codex. Pendiente de ratificación y revisión.
 - 0.2 — 2026-12-17: registra el acuerdo de Dirección sobre comunicaciones rutinarias y decisiones reservadas, precisa la evidencia en Tonalli Memo y corrige el sentido del desafío de buzón. Pendiente de nueva revisión y ratificación del protocolo.
+- 0.3 — 2026-12-18: incorpora la decisión de Dirección sobre autonomía en tres niveles, evidencia pública de G1 con desafío privado, clave dedicada y canal directo soberano. G1–G5 no se dan por superadas.
