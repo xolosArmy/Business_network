@@ -166,12 +166,18 @@
       "date": "2026-12-26",
       "edition": "1/1",
       "url": "https://xolosarmy.xyz/blog/colectividad-xoloitzcuintle/el-heredero-del-trueno",
-      "token_id": null,
-      "mint_status": "pending",
+      "token_id": "09329abb3ea87c0bc52cd14693ed3906f8831c35f3bdff59d1f4fac1f1e6e673",
+      "mint_status": "minted",
       "protocol": "SLP NFT1 Child",
       "image": "https://xolosarmy.xyz/assets/colectividad-xoloitzcuintle/el-heredero-del-trueno.png",
       "original_image_sha256": "37dff558988128c76225b27ab7d82672c371d64762c61814a56922b2e04d7779",
-      "roblox_exhibition_status": "planned"
+      "roblox_exhibition_status": "planned",
+      "explorer_url": "https://explorer.xolosarmy.xyz/token/09329abb3ea87c0bc52cd14693ed3906f8831c35f3bdff59d1f4fac1f1e6e673",
+      "mint_tx_url": "https://explorer.xolosarmy.xyz/tx/09329abb3ea87c0bc52cd14693ed3906f8831c35f3bdff59d1f4fac1f1e6e673",
+      "metadata_uri": "ipfs://QmWX8thDjymG8vESNxVL93KoeHs7wjSbVr249cq1wvgErK",
+      "metadata_sha256": "a5c52959af855244a4314ffc53f8f489beeb849545723a68ba244bddb8ff8fa8",
+      "minted_image": "ipfs://QmaieVd3vS4ZHEt3ruRBLrGX58hterdCuGHiZfEmnDQLVi",
+      "minted_image_sha256": "e458cbc6a1e71c5ac65848683afbfbd5a6de637f177e2076a477cfe0a20dc90d"
     }
   ]
 }
