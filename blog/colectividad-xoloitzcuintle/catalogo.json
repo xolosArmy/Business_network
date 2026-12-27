@@ -177,7 +177,14 @@
       "metadata_uri": "ipfs://QmWX8thDjymG8vESNxVL93KoeHs7wjSbVr249cq1wvgErK",
       "metadata_sha256": "a5c52959af855244a4314ffc53f8f489beeb849545723a68ba244bddb8ff8fa8",
       "minted_image": "ipfs://QmaieVd3vS4ZHEt3ruRBLrGX58hterdCuGHiZfEmnDQLVi",
-      "minted_image_sha256": "e458cbc6a1e71c5ac65848683afbfbd5a6de637f177e2076a477cfe0a20dc90d"
+      "minted_image_sha256": "e458cbc6a1e71c5ac65848683afbfbd5a6de637f177e2076a477cfe0a20dc90d",
+      "announcement": {
+        "protocol": "Tonalli Memo TM1",
+        "txid": "4960ca75b693e55e0b6fec895658508f10c7f20416be6f5449cb72f68b98414d",
+        "status": "verified_visible_in_feed",
+        "date": "2026-12-26",
+        "explorer_url": "https://explorer.xolosarmy.xyz/tx/4960ca75b693e55e0b6fec895658508f10c7f20416be6f5449cb72f68b98414d"
+      }
     }
   ]
 }
