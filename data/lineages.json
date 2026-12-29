@@ -1,5 +1,45 @@
 [
   {
+    "txid": "cc622b59410b36530ff6e5c6764ebf7a9670a113b27999369c1c0db9b9e1104f",
+    "blockHeight": 982030,
+    "timestamp": 1798569350,
+    "protocol": "XOLO",
+    "version": "v1",
+    "eventType": "reg",
+    "tokenId": "cc622b59410b36530ff6e5c6764ebf7a9670a113b27999369c1c0db9b9e1104f",
+    "cid": "QmQzd9wHtXNPrt6xRwZbA8WxsTRnsEn6kxNKJRe1Qb8cdr",
+    "rawOpReturnHex": "6a04534c500001410747454e4553495308584f4c4f534e46540e59617175692052616dc3ad72657a35697066733a2f2f516d517a6439774874584e507274367852775a62413857787354526e73456e366b784e4b4a526531516238636472202f962fa2b8fe8eedcddc5f5afa8e1668bdd3ecac4e5dc36e3e5e91e4134a724801004c00080000000000000001",
+    "decodedText": "SLP NFT1 | XOLOSNFT | Yaqui Ramírez",
+    "onchain": {
+      "groupTokenId": "bf8e0b5cd60fe4d6354c662b28542e0f3c3d69941eb039426d65bcdb7fe9f48c",
+      "blockHash": "00000000000000005fcea889ebd1b4d16d6a2cf7f4208b041970fda4eb2ec9b6",
+      "title": "Yaqui Ramírez",
+      "issuerScript": "76a9143c0995f962a39c760b06e67ec1efe1f780d5628488ac",
+      "documentHash": "2f962fa2b8fe8eedcddc5f5afa8e1668bdd3ecac4e5dc36e3e5e91e4134a7248"
+    },
+    "slug": null,
+    "provenance": {
+      "inclusion": "ipfs_anchored_lineage",
+      "metadata": "ipfs_sha256_matches_slp"
+    },
+    "ipfs": {
+      "cid": "QmQzd9wHtXNPrt6xRwZbA8WxsTRnsEn6kxNKJRe1Qb8cdr",
+      "documentHash": "2f962fa2b8fe8eedcddc5f5afa8e1668bdd3ecac4e5dc36e3e5e91e4134a7248",
+      "url": "https://gateway.pinata.cloud/ipfs/QmQzd9wHtXNPrt6xRwZbA8WxsTRnsEn6kxNKJRe1Qb8cdr",
+      "status": 200,
+      "state": "validated",
+      "ok": true
+    },
+    "hasParents": false,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    },
+    "parentTokenId": null,
+    "motherTokenId": null,
+    "name": "Yaqui Ramírez"
+  },
+  {
     "txid": "c62655ed5b818d71b62b7744b1ff88d9b75f1b2d106aa1da489cb27f4a0cb646",
     "blockHeight": 982029,
     "timestamp": 1798569183,

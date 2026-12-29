@@ -1,5 +1,20 @@
 [
   {
+    "txid": "cc622b59410b36530ff6e5c6764ebf7a9670a113b27999369c1c0db9b9e1104f",
+    "slug": null,
+    "tokenId": "cc622b59410b36530ff6e5c6764ebf7a9670a113b27999369c1c0db9b9e1104f",
+    "cid": "QmQzd9wHtXNPrt6xRwZbA8WxsTRnsEn6kxNKJRe1Qb8cdr",
+    "nombre": "Yaqui Ramírez",
+    "timestamp": 1798569350,
+    "blockHeight": 982030,
+    "hasParents": false,
+    "ipfsOk": true,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    }
+  },
+  {
     "txid": "c62655ed5b818d71b62b7744b1ff88d9b75f1b2d106aa1da489cb27f4a0cb646",
     "slug": null,
     "tokenId": "c62655ed5b818d71b62b7744b1ff88d9b75f1b2d106aa1da489cb27f4a0cb646",
@@ -212,21 +227,6 @@
     "nombre": "Marcela 61 — La luz de la celebración",
     "timestamp": 1789405271,
     "blockHeight": 966778,
-    "hasParents": false,
-    "ipfsOk": true,
-    "genealogy": {
-      "documented": null,
-      "verified": false
-    }
-  },
-  {
-    "txid": "4b5f8e0da1ead04f2710e0fe895ef5b3ea60362a0583867c1e6e11f7e611e144",
-    "slug": "ttulo",
-    "tokenId": "4b5f8e0da1ead04f2710e0fe895ef5b3ea60362a0583867c1e6e11f7e611e144",
-    "cid": "Qmbienxc5JX6AdZaWq9qr2PcvTBn4WhAPsqmPv1AYhkPGQ",
-    "nombre": "Título: Marcela 61 — Guardiana de la manada",
-    "timestamp": 1789405076,
-    "blockHeight": 966777,
     "hasParents": false,
     "ipfsOk": true,
     "genealogy": {
