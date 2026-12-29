@@ -1,5 +1,45 @@
 [
   {
+    "txid": "c62655ed5b818d71b62b7744b1ff88d9b75f1b2d106aa1da489cb27f4a0cb646",
+    "blockHeight": 982029,
+    "timestamp": 1798569183,
+    "protocol": "XOLO",
+    "version": "v1",
+    "eventType": "reg",
+    "tokenId": "c62655ed5b818d71b62b7744b1ff88d9b75f1b2d106aa1da489cb27f4a0cb646",
+    "cid": "Qmf8orhQdyJ7QjJG3NLyxTncueQyNXhv4a774k86YCg8Yp",
+    "rawOpReturnHex": "6a04534c500001410747454e4553495308584f4c4f534e46540e4d6f6e65742052616dc3ad72657a35697066733a2f2f516d66386f72685164794a37516a4a47334e4c7978546e63756551794e58687634613737346b3836594367385970204304d21122f3aee6712bafe571f9ceb7e36fbf2157512ba20d12f5695207e64101004c00080000000000000001",
+    "decodedText": "SLP NFT1 | XOLOSNFT | Monet Ramírez",
+    "onchain": {
+      "groupTokenId": "bf8e0b5cd60fe4d6354c662b28542e0f3c3d69941eb039426d65bcdb7fe9f48c",
+      "blockHash": "00000000000000009a6668cc54c96326fa994687c7553831ffc7607272e87b5a",
+      "title": "Monet Ramírez",
+      "issuerScript": "76a9143c0995f962a39c760b06e67ec1efe1f780d5628488ac",
+      "documentHash": "4304d21122f3aee6712bafe571f9ceb7e36fbf2157512ba20d12f5695207e641"
+    },
+    "slug": null,
+    "provenance": {
+      "inclusion": "ipfs_anchored_lineage",
+      "metadata": "ipfs_sha256_matches_slp"
+    },
+    "ipfs": {
+      "cid": "Qmf8orhQdyJ7QjJG3NLyxTncueQyNXhv4a774k86YCg8Yp",
+      "documentHash": "4304d21122f3aee6712bafe571f9ceb7e36fbf2157512ba20d12f5695207e641",
+      "url": "https://gateway.pinata.cloud/ipfs/Qmf8orhQdyJ7QjJG3NLyxTncueQyNXhv4a774k86YCg8Yp",
+      "status": 200,
+      "state": "validated",
+      "ok": true
+    },
+    "hasParents": false,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    },
+    "parentTokenId": null,
+    "motherTokenId": null,
+    "name": "Monet Ramírez"
+  },
+  {
     "txid": "a58412e07a6c793679bdb85b62809458ad6af274a5cc145654e724e149d891fa",
     "blockHeight": 974987,
     "timestamp": 1794348406,

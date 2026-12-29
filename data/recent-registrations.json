@@ -1,5 +1,20 @@
 [
   {
+    "txid": "c62655ed5b818d71b62b7744b1ff88d9b75f1b2d106aa1da489cb27f4a0cb646",
+    "slug": null,
+    "tokenId": "c62655ed5b818d71b62b7744b1ff88d9b75f1b2d106aa1da489cb27f4a0cb646",
+    "cid": "Qmf8orhQdyJ7QjJG3NLyxTncueQyNXhv4a774k86YCg8Yp",
+    "nombre": "Monet Ramírez",
+    "timestamp": 1798569183,
+    "blockHeight": 982029,
+    "hasParents": false,
+    "ipfsOk": true,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    }
+  },
+  {
     "txid": "a58412e07a6c793679bdb85b62809458ad6af274a5cc145654e724e149d891fa",
     "slug": "xochitl-ramirez",
     "tokenId": "a58412e07a6c793679bdb85b62809458ad6af274a5cc145654e724e149d891fa",
@@ -212,21 +227,6 @@
     "nombre": "Título: Marcela 61 — Guardiana de la manada",
     "timestamp": 1789405076,
     "blockHeight": 966777,
-    "hasParents": false,
-    "ipfsOk": true,
-    "genealogy": {
-      "documented": null,
-      "verified": false
-    }
-  },
-  {
-    "txid": "a1e1789849d17e4d82b93658ae728df38799f342b1e2c548bbe8bfd2982f8738",
-    "slug": "trivia",
-    "tokenId": "a1e1789849d17e4d82b93658ae728df38799f342b1e2c548bbe8bfd2982f8738",
-    "cid": "QmWf6M4Bgk5YKsr1TDp8P3BVn1t8WZ3L8W8dmWm7LoSb84",
-    "nombre": "Trivia Xoloitzcuintle — Tlilxóchitl Ramírez 🐕🇲🇽",
-    "timestamp": 1789166978,
-    "blockHeight": 966359,
     "hasParents": false,
     "ipfsOk": true,
     "genealogy": {
