@@ -80,6 +80,46 @@
     "name": "Monet Ramírez"
   },
   {
+    "txid": "66bab118fd5047f392454af318b0b6da83b5e938b77b3f061831b2762466ceb8",
+    "blockHeight": 982025,
+    "timestamp": 1798567279,
+    "protocol": "XOLO",
+    "version": "v1",
+    "eventType": "reg",
+    "tokenId": "66bab118fd5047f392454af318b0b6da83b5e938b77b3f061831b2762466ceb8",
+    "cid": "QmWwD4gsqjv8rRskJ7kZDiitT1bbb5NVV8LsTy2Vow3GGU",
+    "rawOpReturnHex": "6a04534c500001410747454e4553495308584f4c4f534e465411546c61746f616e692052616dc3ad72657a35697066733a2f2f516d577744346773716a76387252736b4a376b5a446969745431626262354e5656384c73547932566f773347475520938cd79df8f92b7f471a6661c6b5575b36006dcfd903107a099e91dccd68e9dd01004c00080000000000000001",
+    "decodedText": "SLP NFT1 | XOLOSNFT | Tlatoani Ramírez",
+    "onchain": {
+      "groupTokenId": "bf8e0b5cd60fe4d6354c662b28542e0f3c3d69941eb039426d65bcdb7fe9f48c",
+      "blockHash": "0000000000000000a0efa14eb365bb5448c9ff2ddcc66d6a73ea230b3377a0a2",
+      "title": "Tlatoani Ramírez",
+      "issuerScript": "76a9143c0995f962a39c760b06e67ec1efe1f780d5628488ac",
+      "documentHash": "938cd79df8f92b7f471a6661c6b5575b36006dcfd903107a099e91dccd68e9dd"
+    },
+    "slug": null,
+    "provenance": {
+      "inclusion": "ipfs_anchored_lineage",
+      "metadata": "ipfs_sha256_matches_slp"
+    },
+    "ipfs": {
+      "cid": "QmWwD4gsqjv8rRskJ7kZDiitT1bbb5NVV8LsTy2Vow3GGU",
+      "documentHash": "938cd79df8f92b7f471a6661c6b5575b36006dcfd903107a099e91dccd68e9dd",
+      "url": "https://gateway.pinata.cloud/ipfs/QmWwD4gsqjv8rRskJ7kZDiitT1bbb5NVV8LsTy2Vow3GGU",
+      "status": 200,
+      "state": "validated",
+      "ok": true
+    },
+    "hasParents": false,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    },
+    "parentTokenId": null,
+    "motherTokenId": null,
+    "name": "Tlatoani Ramírez"
+  },
+  {
     "txid": "a58412e07a6c793679bdb85b62809458ad6af274a5cc145654e724e149d891fa",
     "blockHeight": 974987,
     "timestamp": 1794348406,

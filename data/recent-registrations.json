@@ -30,6 +30,21 @@
     }
   },
   {
+    "txid": "66bab118fd5047f392454af318b0b6da83b5e938b77b3f061831b2762466ceb8",
+    "slug": null,
+    "tokenId": "66bab118fd5047f392454af318b0b6da83b5e938b77b3f061831b2762466ceb8",
+    "cid": "QmWwD4gsqjv8rRskJ7kZDiitT1bbb5NVV8LsTy2Vow3GGU",
+    "nombre": "Tlatoani Ramírez",
+    "timestamp": 1798567279,
+    "blockHeight": 982025,
+    "hasParents": false,
+    "ipfsOk": true,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    }
+  },
+  {
     "txid": "a58412e07a6c793679bdb85b62809458ad6af274a5cc145654e724e149d891fa",
     "slug": "xochitl-ramirez",
     "tokenId": "a58412e07a6c793679bdb85b62809458ad6af274a5cc145654e724e149d891fa",
@@ -212,21 +227,6 @@
     "nombre": "Marcela 61 — El abrazo de la manada",
     "timestamp": 1789406107,
     "blockHeight": 966779,
-    "hasParents": false,
-    "ipfsOk": true,
-    "genealogy": {
-      "documented": null,
-      "verified": false
-    }
-  },
-  {
-    "txid": "5434804f5c0e508cbd85e75f028568ab35c673e03ea4bcce98ba01b6859549e4",
-    "slug": "marcela",
-    "tokenId": "5434804f5c0e508cbd85e75f028568ab35c673e03ea4bcce98ba01b6859549e4",
-    "cid": "QmfPmhBDWPYbe1AqDZCwEjubPhyrdFvNFzTTsVtE1FXxic",
-    "nombre": "Marcela 61 — La luz de la celebración",
-    "timestamp": 1789405271,
-    "blockHeight": 966778,
     "hasParents": false,
     "ipfsOk": true,
     "genealogy": {
