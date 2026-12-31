@@ -1,5 +1,45 @@
 [
   {
+    "txid": "1cca30989d154edcf71a58dee673bbc85260e21bf7735263d2f321cc063a94c4",
+    "blockHeight": 982326,
+    "timestamp": 1798746446,
+    "protocol": "XOLO",
+    "version": "v1",
+    "eventType": "reg",
+    "tokenId": "1cca30989d154edcf71a58dee673bbc85260e21bf7735263d2f321cc063a94c4",
+    "cid": "QmSHzCpQdxBTKUrWQT2nxtBQiC96xXo4RMS3ADKsWQ6kE6",
+    "rawOpReturnHex": "6a04534c500001410747454e4553495308584f4c4f534e46540d43686f6b2052616dc3ad72657a35697066733a2f2f516d53487a437051647842544b5572575154326e787442516943393678586f34524d533341444b735751366b453620f062a54484c6a504bb8e1b401daecee2e24e90de3e21abf55e465608a31d0a5a01004c00080000000000000001",
+    "decodedText": "SLP NFT1 | XOLOSNFT | Chok Ramírez",
+    "onchain": {
+      "groupTokenId": "bf8e0b5cd60fe4d6354c662b28542e0f3c3d69941eb039426d65bcdb7fe9f48c",
+      "blockHash": "000000000000000064a61c34d3090c312e2b8cc9dde68f8ecfeb4937da6298a2",
+      "title": "Chok Ramírez",
+      "issuerScript": "76a9143c0995f962a39c760b06e67ec1efe1f780d5628488ac",
+      "documentHash": "f062a54484c6a504bb8e1b401daecee2e24e90de3e21abf55e465608a31d0a5a"
+    },
+    "slug": null,
+    "provenance": {
+      "inclusion": "ipfs_anchored_lineage",
+      "metadata": "ipfs_sha256_matches_slp"
+    },
+    "ipfs": {
+      "cid": "QmSHzCpQdxBTKUrWQT2nxtBQiC96xXo4RMS3ADKsWQ6kE6",
+      "documentHash": "f062a54484c6a504bb8e1b401daecee2e24e90de3e21abf55e465608a31d0a5a",
+      "url": "https://gateway.pinata.cloud/ipfs/QmSHzCpQdxBTKUrWQT2nxtBQiC96xXo4RMS3ADKsWQ6kE6",
+      "status": 200,
+      "state": "validated",
+      "ok": true
+    },
+    "hasParents": false,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    },
+    "parentTokenId": null,
+    "motherTokenId": null,
+    "name": "Chok Ramírez"
+  },
+  {
     "txid": "cc622b59410b36530ff6e5c6764ebf7a9670a113b27999369c1c0db9b9e1104f",
     "blockHeight": 982030,
     "timestamp": 1798569350,

@@ -1,5 +1,20 @@
 [
   {
+    "txid": "1cca30989d154edcf71a58dee673bbc85260e21bf7735263d2f321cc063a94c4",
+    "slug": null,
+    "tokenId": "1cca30989d154edcf71a58dee673bbc85260e21bf7735263d2f321cc063a94c4",
+    "cid": "QmSHzCpQdxBTKUrWQT2nxtBQiC96xXo4RMS3ADKsWQ6kE6",
+    "nombre": "Chok Ramírez",
+    "timestamp": 1798746446,
+    "blockHeight": 982326,
+    "hasParents": false,
+    "ipfsOk": true,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    }
+  },
+  {
     "txid": "cc622b59410b36530ff6e5c6764ebf7a9670a113b27999369c1c0db9b9e1104f",
     "slug": null,
     "tokenId": "cc622b59410b36530ff6e5c6764ebf7a9670a113b27999369c1c0db9b9e1104f",
@@ -212,21 +227,6 @@
     "nombre": "Sesasi Ramírez — Celebración de cumpleaños · 2026",
     "timestamp": 1789698780,
     "blockHeight": 967277,
-    "hasParents": false,
-    "ipfsOk": true,
-    "genealogy": {
-      "documented": null,
-      "verified": false
-    }
-  },
-  {
-    "txid": "d2e66260d69158171d80a270a6cba041508c57767f52ef106f1a6beda85988d6",
-    "slug": "marcela",
-    "tokenId": "d2e66260d69158171d80a270a6cba041508c57767f52ef106f1a6beda85988d6",
-    "cid": "QmR141EcoBjyNVrrEm2Sh7M3Nz8K7NtBPwKuAKpTMRrp3b",
-    "nombre": "Marcela 61 — El abrazo de la manada",
-    "timestamp": 1789406107,
-    "blockHeight": 966779,
     "hasParents": false,
     "ipfsOk": true,
     "genealogy": {
