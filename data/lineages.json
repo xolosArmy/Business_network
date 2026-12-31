@@ -1,5 +1,45 @@
 [
   {
+    "txid": "bfc44f996f33170fe7eb49f654cfdf786745f51206af2ae5d4c412945466d1bf",
+    "blockHeight": 982347,
+    "timestamp": 1798758183,
+    "protocol": "XOLO",
+    "version": "v1",
+    "eventType": "reg",
+    "tokenId": "bfc44f996f33170fe7eb49f654cfdf786745f51206af2ae5d4c412945466d1bf",
+    "cid": "QmUURBHMNKwB52CJ6VQaoMyrWbeTAAWXaS78XgpLQ5kFxj",
+    "rawOpReturnHex": "6a04534c500001410747454e4553495308584f4c4f534e4654264b7579656e2052616dc3ad72657a207c204c696e616a6520586f6c6f69747a6375696e746c6535697066733a2f2f516d55555242484d4e4b77423532434a365651616f4d79725762655441415758615337385867704c51356b46786a20a2e03e098caaadbea7f035a76003170573836f93efdd389319b87a3b00d81b0e01004c00080000000000000001",
+    "decodedText": "SLP NFT1 | XOLOSNFT | Kuyen Ramírez | Linaje Xoloitzcuintle",
+    "onchain": {
+      "groupTokenId": "bf8e0b5cd60fe4d6354c662b28542e0f3c3d69941eb039426d65bcdb7fe9f48c",
+      "blockHash": "00000000000000003fdd1638d4c5ce2316b239278738cc3cf824d9319a88430b",
+      "title": "Kuyen Ramírez | Linaje Xoloitzcuintle",
+      "issuerScript": "76a9143c0995f962a39c760b06e67ec1efe1f780d5628488ac",
+      "documentHash": "a2e03e098caaadbea7f035a76003170573836f93efdd389319b87a3b00d81b0e"
+    },
+    "slug": null,
+    "provenance": {
+      "inclusion": "ipfs_anchored_lineage",
+      "metadata": "ipfs_sha256_matches_slp"
+    },
+    "ipfs": {
+      "cid": "QmUURBHMNKwB52CJ6VQaoMyrWbeTAAWXaS78XgpLQ5kFxj",
+      "documentHash": "a2e03e098caaadbea7f035a76003170573836f93efdd389319b87a3b00d81b0e",
+      "url": "https://gateway.pinata.cloud/ipfs/QmUURBHMNKwB52CJ6VQaoMyrWbeTAAWXaS78XgpLQ5kFxj",
+      "status": 200,
+      "state": "validated",
+      "ok": true
+    },
+    "hasParents": false,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    },
+    "parentTokenId": null,
+    "motherTokenId": null,
+    "name": "Kuyen Ramírez | Linaje Xoloitzcuintle"
+  },
+  {
     "txid": "1cca30989d154edcf71a58dee673bbc85260e21bf7735263d2f321cc063a94c4",
     "blockHeight": 982326,
     "timestamp": 1798746446,

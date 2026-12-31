@@ -1,5 +1,20 @@
 [
   {
+    "txid": "bfc44f996f33170fe7eb49f654cfdf786745f51206af2ae5d4c412945466d1bf",
+    "slug": null,
+    "tokenId": "bfc44f996f33170fe7eb49f654cfdf786745f51206af2ae5d4c412945466d1bf",
+    "cid": "QmUURBHMNKwB52CJ6VQaoMyrWbeTAAWXaS78XgpLQ5kFxj",
+    "nombre": "Kuyen Ramírez | Linaje Xoloitzcuintle",
+    "timestamp": 1798758183,
+    "blockHeight": 982347,
+    "hasParents": false,
+    "ipfsOk": true,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    }
+  },
+  {
     "txid": "1cca30989d154edcf71a58dee673bbc85260e21bf7735263d2f321cc063a94c4",
     "slug": null,
     "tokenId": "1cca30989d154edcf71a58dee673bbc85260e21bf7735263d2f321cc063a94c4",
@@ -212,21 +227,6 @@
     "nombre": "Teyolia Ramírez — La princesa de la casa",
     "timestamp": 1789702512,
     "blockHeight": 967286,
-    "hasParents": false,
-    "ipfsOk": true,
-    "genealogy": {
-      "documented": null,
-      "verified": false
-    }
-  },
-  {
-    "txid": "fb9cb8e412873c3af64f73ccb89b7323c8e3c186ee2b131a049bf64996beafbc",
-    "slug": "sesasi",
-    "tokenId": "fb9cb8e412873c3af64f73ccb89b7323c8e3c186ee2b131a049bf64996beafbc",
-    "cid": "QmV7XVfXzKC5zSD7ZdzRwk8D7rRjvyGRuDKpayhq2ckWd3",
-    "nombre": "Sesasi Ramírez — Celebración de cumpleaños · 2026",
-    "timestamp": 1789698780,
-    "blockHeight": 967277,
     "hasParents": false,
     "ipfsOk": true,
     "genealogy": {
