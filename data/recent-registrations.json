@@ -15,6 +15,21 @@
     }
   },
   {
+    "txid": "121ba4ab8ee3fac865db97d62333d554e21b3075c5c0ca5a6fc0a2ee254bd0f5",
+    "slug": null,
+    "tokenId": "121ba4ab8ee3fac865db97d62333d554e21b3075c5c0ca5a6fc0a2ee254bd0f5",
+    "cid": "QmdemzjecdxgU9x3bX8HQSmHUa61sGzVGQEvphSkytchiT",
+    "nombre": "Tepozteco Ramírez",
+    "timestamp": 1798757627,
+    "blockHeight": 982345,
+    "hasParents": false,
+    "ipfsOk": true,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    }
+  },
+  {
     "txid": "1cca30989d154edcf71a58dee673bbc85260e21bf7735263d2f321cc063a94c4",
     "slug": null,
     "tokenId": "1cca30989d154edcf71a58dee673bbc85260e21bf7735263d2f321cc063a94c4",
@@ -216,21 +231,6 @@
           "txid": "6a14c61eee376cb86ec310bc0a9bf68ed501439ac3ab0378c1a9885e559165ed"
         }
       },
-      "verified": false
-    }
-  },
-  {
-    "txid": "a6e2171d6bbca37212bf4541747ba9d4c5762402a9a3095c8848d4523c63e9c0",
-    "slug": "teyolia",
-    "tokenId": "a6e2171d6bbca37212bf4541747ba9d4c5762402a9a3095c8848d4523c63e9c0",
-    "cid": "QmajBgbFwscVJJieD76nN96wpgFap4zgsoQoiLV6513CcA",
-    "nombre": "Teyolia Ramírez — La princesa de la casa",
-    "timestamp": 1789702512,
-    "blockHeight": 967286,
-    "hasParents": false,
-    "ipfsOk": true,
-    "genealogy": {
-      "documented": null,
       "verified": false
     }
   }

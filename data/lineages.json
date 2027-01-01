@@ -40,6 +40,46 @@
     "name": "Kuyen Ramírez | Linaje Xoloitzcuintle"
   },
   {
+    "txid": "121ba4ab8ee3fac865db97d62333d554e21b3075c5c0ca5a6fc0a2ee254bd0f5",
+    "blockHeight": 982345,
+    "timestamp": 1798757627,
+    "protocol": "XOLO",
+    "version": "v1",
+    "eventType": "reg",
+    "tokenId": "121ba4ab8ee3fac865db97d62333d554e21b3075c5c0ca5a6fc0a2ee254bd0f5",
+    "cid": "QmdemzjecdxgU9x3bX8HQSmHUa61sGzVGQEvphSkytchiT",
+    "rawOpReturnHex": "6a04534c500001410747454e4553495308584f4c4f534e4654125465706f7a7465636f2052616dc3ad72657a35697066733a2f2f516d64656d7a6a6563647867553978336258384851536d485561363173477a56475145767068536b7974636869542094fa7098b0cea4c648ea42eef78ca00bc414381abf8ac546ecbb68a74008a35201004c00080000000000000001",
+    "decodedText": "SLP NFT1 | XOLOSNFT | Tepozteco Ramírez",
+    "onchain": {
+      "groupTokenId": "bf8e0b5cd60fe4d6354c662b28542e0f3c3d69941eb039426d65bcdb7fe9f48c",
+      "blockHash": "000000000000000008876ac01d4c255240470d0b6774542d74d182449c6cde68",
+      "title": "Tepozteco Ramírez",
+      "issuerScript": "76a9143c0995f962a39c760b06e67ec1efe1f780d5628488ac",
+      "documentHash": "94fa7098b0cea4c648ea42eef78ca00bc414381abf8ac546ecbb68a74008a352"
+    },
+    "slug": null,
+    "provenance": {
+      "inclusion": "ipfs_anchored_lineage",
+      "metadata": "ipfs_sha256_matches_slp"
+    },
+    "ipfs": {
+      "cid": "QmdemzjecdxgU9x3bX8HQSmHUa61sGzVGQEvphSkytchiT",
+      "documentHash": "94fa7098b0cea4c648ea42eef78ca00bc414381abf8ac546ecbb68a74008a352",
+      "url": "https://gateway.pinata.cloud/ipfs/QmdemzjecdxgU9x3bX8HQSmHUa61sGzVGQEvphSkytchiT",
+      "status": 200,
+      "state": "validated",
+      "ok": true
+    },
+    "hasParents": false,
+    "genealogy": {
+      "documented": null,
+      "verified": false
+    },
+    "parentTokenId": null,
+    "motherTokenId": null,
+    "name": "Tepozteco Ramírez"
+  },
+  {
     "txid": "1cca30989d154edcf71a58dee673bbc85260e21bf7735263d2f321cc063a94c4",
     "blockHeight": 982326,
     "timestamp": 1798746446,

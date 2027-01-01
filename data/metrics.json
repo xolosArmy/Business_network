@@ -1,15 +1,15 @@
 {
-  "linajes_registrados": 136,
-  "linajes_validados_ipfs": 136,
+  "linajes_registrados": 137,
+  "linajes_validados_ipfs": 137,
   "registros_con_padre_y_madre": 30,
   "registros_con_padre_y_madre_verificados": 0,
-  "txs_xolo_detectadas": 136,
-  "ipfs_disponibles": 136,
+  "txs_xolo_detectadas": 137,
+  "ipfs_disponibles": 137,
   "ipfs_fallidos": 0,
   "ipfs_temporales": 0,
   "ipfs_no_comprobados": 0,
   "nfts_con_slug_resuelto": 130,
   "ult_registro_txid": "bfc44f996f33170fe7eb49f654cfdf786745f51206af2ae5d4c412945466d1bf",
   "ult_registro_slug": null,
-  "ultima_actualizacion": "2026-12-31T23:45:08.679Z"
+  "ultima_actualizacion": "2027-01-01T00:00:09.945Z"
 }
